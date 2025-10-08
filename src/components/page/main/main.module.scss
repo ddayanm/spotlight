@@ -1,0 +1,63 @@
+.container {
+  .main {
+    .cards {
+      display: flex;
+      justify-content: space-evenly;
+      flex-wrap: wrap;
+      gap: 20px;
+
+      .card {
+        width: 100%;
+        max-width: 240px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        overflow: hidden; 
+        border-radius: 17px;
+
+        img {
+          width: 100%;
+          max-width: 250px;
+          height: 240px;
+          object-fit: cover;
+          border-radius: 17px;
+          transition: all 0.5s ease;
+        }
+
+        &:hover img {
+          transform: scale(1.05);
+          opacity: 0.9;
+        }
+
+        .text {
+          p {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+            font-size: clamp(0.938rem, 1.006rem + -0.34vw, 0.75rem);
+            color: rgba(0, 0, 0, 0.842);
+            font-weight: 400;
+          }
+
+          &:hover p {
+            cursor: pointer;
+            text-decoration: underline 1px;
+          }
+
+          span {
+            font-size: clamp(1.063rem, 1.131rem + -0.34vw, 0.875rem);
+            font-weight: 400;
+            color: black;
+          }
+        }
+
+        .icons {
+          display: flex;
+          justify-content: end;
+          gap: 5px;
+        }
+      }
+    }
+  }
+}

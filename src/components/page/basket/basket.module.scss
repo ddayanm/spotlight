@@ -1,0 +1,126 @@
+.container {
+  width: 100%;
+  border-bottom: 1px solid rgba(198, 176, 176, 0.266);
+  padding-block: 40px;
+  .cart {
+    .carts {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .btns {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        .sub {
+          display: flex;
+          gap: 20px;
+          align-items: center;
+          h5 {
+            color: black;
+            font-weight: 400;
+            font-size: 17px;
+          }
+          p{
+            font-size: 17px;
+          }
+        }
+        span{
+            font-size: 14px;
+            color: rgba(0, 0, 0, 0.573);
+            padding-block: 17px;
+        }
+        button{
+        
+            width: 100%;
+            max-width: 360px;
+            border: none;
+            font-size: 15px;
+            padding-block: 14px;
+            background-color: #FCE477;
+        }
+      }
+      .h {
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+        gap: 20px;
+        h1 {
+          font-size: 35px;
+          font-weight: 400;
+        }
+        p {
+          font-size: 17px;
+          padding: 1px;
+          text-decoration: underline 1px;
+        }
+      }
+      .prices {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        h2 {
+          font-size: 11px;
+          color: rgba(0, 0, 0, 0.534);
+          font-weight: 400;
+        }
+        .p {
+          width: 100%;
+          max-width: 400px;
+          display: flex;
+          justify-content: space-between;
+          gap: 20px;
+        }
+      }
+      .block {
+        padding-block: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        .image {
+          width: 45%;
+          display: flex;
+          gap: 40px;
+          img {
+            width: 100%;
+            max-width: 110px;
+            height: 130px;
+            border-radius: 2px;
+          }
+          .prod {
+            width: 100%;
+            max-width: 200px;
+            display: flex;
+            flex-direction: column;
+            h4 {
+              font-size: 15px;
+              font-weight: 400;
+            }
+            p {
+              font-size: 13px;
+              font-weight: 500;
+            }
+          }
+        }
+        .count {
+          display: flex;
+          align-items: center;
+          gap: 25px;
+          button {
+            span:first-child {
+              cursor: pointer;
+
+              padding: 3px 28px 3px 2px;
+              font-size: 20px;
+            }
+            span:last-child {
+              cursor: pointer;
+
+              padding: 3px 2px 3px 28px;
+              font-size: 20px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

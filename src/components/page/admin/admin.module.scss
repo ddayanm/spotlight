@@ -1,0 +1,17 @@
+.container{
+    padding-block: 50px;
+    .admin{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        // flex-direction: column;
+        gap: 20px;
+        input{
+            width: 100%;
+            max-width: 400px;
+            padding: 12px 20px;
+            border: 1px solid black;
+            border-radius: 10px;
+        }
+    }
+}

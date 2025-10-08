@@ -1,0 +1,1 @@
+export const API = "https://api-crud.elcho.dev/api/v1/32be9-1a71b-0d8e3/t"

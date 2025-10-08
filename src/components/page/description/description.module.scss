@@ -1,0 +1,185 @@
+hr {
+  width: 100%;
+  color: rgba(247, 0, 0, 0.151);
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  .description {
+    .modal{
+      position: absolute;
+      top: 188px;
+      left: 851px;
+      transform:  translate(-50%, -50%);
+      background-color: #FFF;
+      padding: 20px;
+      border-radius: 5px;
+      width: 380px;
+      height: 360px;
+      z-index: 10;
+      display: flex;
+      gap: 20px;
+      border: 1px solid black;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      .window{
+        width: 100%;
+        // max-width: 300px;
+        // height: 530px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        
+        gap: 20px;
+        .i{
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          span{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            
+          }
+        }
+        .name{
+          width: 100%;
+          display: flex;
+          gap: 20px;
+          img{
+            width: 100%;
+            max-width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px;
+          }
+          h5{
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+        .btn1{
+          width: 100%;
+          
+        }
+        .btn2{
+          background-color: #FCE477;
+          border: none;
+         
+        }&:hover .btn2{
+           transform: scale(1.2s);
+        }
+        p{
+          text-align: center;
+          text-decoration: underline 1px;
+          
+        }
+      }
+    }
+    .id {
+      position: relative;
+      display: flex;
+      gap: 20px;
+      .image {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        img {
+          width: 100%;
+          max-width: 100%; 
+          height: auto; 
+          object-fit: cover;
+          border-radius: 5px;
+          padding: 10px;
+        }
+        img:last-child {
+          width: 50%;
+          max-width: 50%;
+          height: auto;
+          object-fit: cover;
+          border-radius: 5px;
+        }
+      }
+      .text {
+        padding-left: 25px;
+        width: 100%;
+        max-width: 390px;
+        h2 {
+          width: 100%;
+          max-width: 200px;
+          font-size: 35px;
+          font-weight: 400;
+        }
+        p {
+          padding-block: 10px;
+          font-size: 20px;
+        }
+        .button {
+          padding-bottom: 10px;
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          align-items: start;
+          justify-content: center;
+          .q {
+            color: rgba(0, 0, 0, 0.63);
+            font-size: 13px;
+          }
+          button {
+            span:first-child {
+              cursor: pointer;
+
+              padding: 3px 28px 3px 2px;
+              font-size: 20px;
+            }
+            span:last-child {
+              cursor: pointer;
+
+              padding: 3px 2px 3px 28px;
+              font-size: 20px;
+            }
+          }
+        }
+        .btn {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          button:first-child {
+            background-color: #fff;
+            border: 1.2px solid black;
+            cursor: pointer;
+          }
+          &:hover button:first-child {
+            border: 2px solid black;
+          }
+          button:last-child {
+            background-color: #fce477;
+            font-weight: 400;
+            border: none;
+          }
+          &:hover button:last-child {
+            transform: scale(2s);
+          }
+        }
+        .t {
+          p {
+            font-size: 17px;
+            line-height: 25px;
+            font-size: italic;
+          }
+        }
+        .li {
+          padding: 20px;
+          li {
+            font-size: 17.2px;
+            line-height: 32px;
+            color: #020202b3;
+          }
+        }
+        .share {
+        }
+      }
+    }
+  }
+}
